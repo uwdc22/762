@@ -9,8 +9,10 @@ jobs:
         with:
           distribution: microsoft
           java-version: '25'
+      - run: unzip -q 762-project.zip
       - run: bash ./gradlew build
+        working-directory: 762
       - uses: actions/upload-artifact@v7
         with:
           name: 762-jar
-          path: build/libs/
+          path: 762/build/libs/
