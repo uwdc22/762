@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "762",
+  "id": "client762",
   "version": "${version}",
   "name": "762 Client",
   "description": "A dark, red-accented client-side interface and visual customization starter for Minecraft 1.21.11.",
